@@ -1,0 +1,339 @@
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f9ff;
+    color: #263b50;
+}
+
+/* Header */
+
+header {
+    background-color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.logo {
+    color: #087eaa;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+header p {
+    color: #16a6a0;
+    margin: 5px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #073b70;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #53e0d0;
+}
+
+/* Home Banner */
+
+.hero {
+    background: linear-gradient(120deg, #c9efff, #d8f8f2);
+    padding: 55px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    color: #073b70;
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero-text h2 {
+    color: #0c9a9c;
+    font-size: 25px;
+}
+
+.hero-text p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 90%;
+    max-width: 450px;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px #8eb8ca;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background-color: #087eaa;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #034c70;
+}
+
+/* Common Sections */
+
+.section {
+    padding: 45px 7%;
+    text-align: center;
+}
+
+.heading {
+    color: #087eaa;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.intro {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    color: #536778;
+}
+
+/* Cards */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.card {
+    background-color: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px #d4e4ed;
+    transition: 0.3s;
+    border-bottom: 4px solid #16aaa6;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px #b5d2df;
+}
+
+.card h3 {
+    color: #087eaa;
+}
+
+.card p {
+    line-height: 1.7;
+    color: #536778;
+}
+
+.emoji {
+    font-size: 40px;
+}
+
+/* Services */
+
+.services-section {
+    background-color: #e7f5fb;
+}
+
+/* Health Information */
+
+.health-box {
+    background-color: white;
+    max-width: 900px;
+    margin: auto;
+    text-align: left;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #d4e4ed;
+}
+
+.health-box h3 {
+    color: #087eaa;
+    margin-top: 22px;
+}
+
+.health-box p {
+    line-height: 1.8;
+    color: #536778;
+}
+
+/* Healthy Lifestyle */
+
+.lifestyle {
+    background-color: #e0f7f1;
+}
+
+/* Doctors */
+
+.doctor {
+    border-bottom-color: #0c9a9c;
+}
+
+.note {
+    color: #71808d;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* Contact */
+
+.contact-section {
+    background-color: #e7f5fb;
+}
+
+.contact-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.contact-info,
+.form-box {
+    background-color: white;
+    width: 430px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 4px 15px #d4e4ed;
+}
+
+.contact-info h3,
+.form-box h3 {
+    color: #087eaa;
+}
+
+.contact-info p {
+    line-height: 2;
+}
+
+/* Form */
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 9px 0;
+    border: 1px solid #b9d3df;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+button {
+    background-color: #087eaa;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #034c70;
+}
+
+#result {
+    color: #07865c;
+    font-weight: bold;
+}
+
+/* Footer */
+
+footer {
+    background-color: #073b70;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+footer h2 {
+    color: #53e0d0;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 700px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .contact-info,
+    .form-box {
+        width: 100%;
+    }
+
+    .section {
+        padding: 30px 5%;
+    }
+}
